@@ -96,11 +96,11 @@ const Footer = () => {
               </li>
               <li>
                 <a
-                  href="mailto:contacto@extintoresgarcia.mx"
+                  href="mailto:omarvill19@gmail.com"
                   className="flex items-center gap-3 text-secondary-foreground/70 hover:text-fire-orange transition-colors duration-200"
                 >
                   <Mail className="w-4 h-4 flex-shrink-0" />
-                  <span className="text-sm">contacto@extintoresgarcia.mx</span>
+                  <span className="text-sm">omarvill19@gmail.com</span>
                 </a>
               </li>
               <li className="flex items-start gap-3 text-secondary-foreground/70">
