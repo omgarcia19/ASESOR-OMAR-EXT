@@ -48,8 +48,8 @@ const Contact = () => {
     {
       icon: Mail,
       title: "Email",
-      value: "contacto@extintoresgarcia.mx",
-      href: "mailto:contacto@extintoresgarcia.mx",
+      value: "omarvill19@gmail.com",
+      href: "mailto:omarvill19@gmail.com",
     },
     {
       icon: MapPin,
