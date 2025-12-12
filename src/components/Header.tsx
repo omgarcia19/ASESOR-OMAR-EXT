@@ -47,11 +47,11 @@ const Header = () => {
           {/* CTA Button */}
           <div className="hidden md:flex items-center gap-4">
             <a
-              href="tel:+521234567890"
+              href="tel:+522201664506"
               className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors"
             >
               <Phone className="w-4 h-4" />
-              <span className="font-medium">+52 123 456 7890</span>
+              <span className="font-medium">220 166 4506</span>
             </a>
             <Button variant="default" size="sm" asChild>
               <a href="#contacto">Cotizar Ahora</a>
