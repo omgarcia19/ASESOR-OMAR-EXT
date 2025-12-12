@@ -11,7 +11,7 @@ const Index = () => {
   return (
     <>
       <Helmet>
-        <title>Mantenimiento de Extintores Profesional | ING. Omar García</title>
+        <title>Mantenimiento de Extintores Profesional | Asesor Omar Garcia</title>
         <meta
           name="description"
           content="Servicios profesionales de mantenimiento, recarga, inspección y venta de extintores en Ciudad de México. Cumplimiento de normativas oficiales. Cotización gratuita."

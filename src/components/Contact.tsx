@@ -20,16 +20,40 @@ const Contact = () => {
     e.preventDefault();
     setIsSubmitting(true);
 
-    // Simulate form submission
-    await new Promise((resolve) => setTimeout(resolve, 1000));
+    const form = e.target as HTMLFormElement;
+    const formData = new FormData(form);
+    const data = Object.fromEntries(formData.entries());
 
-    toast({
-      title: "¡Mensaje enviado!",
-      description: "Nos pondremos en contacto contigo pronto.",
-    });
+    try {
+      const response = await fetch("https://hook.us2.make.com/d52f7xnn94tfv85imsa69l29ba4wjwqb", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(data),
+      });
 
+      if (response.ok) {
+        toast({
+          title: "¡Mensaje enviado!",
+          description: "Nos pondremos en contacto contigo pronto.",
+        });
+        form.reset();
+      } else {
+        toast({
+          title: "Error al enviar",
+          description: "Intenta nuevamente más tarde.",
+          variant: "destructive",
+        });
+      }
+    } catch (error) {
+      toast({
+        title: "Error de conexión",
+        description: "No se pudo enviar el mensaje.",
+        variant: "destructive",
+      });
+    }
     setIsSubmitting(false);
-    (e.target as HTMLFormElement).reset();
   };
 
   const contactInfo = [

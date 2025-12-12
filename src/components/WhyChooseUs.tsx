@@ -14,7 +14,7 @@ const WhyChooseUs = () => {
     },
     {
       icon: Users,
-      title: "15+ Años de Experiencia",
+      title: "5+ Años de Experiencia",
       description: "Amplia trayectoria atendiendo empresas e industrias.",
     },
     {
@@ -53,7 +53,7 @@ const WhyChooseUs = () => {
               <span className="text-gradient-fire">Prioridad</span>
             </h2>
             <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
-              Con más de 15 años de experiencia en el mercado, nos hemos
+              Con más de 5 años de experiencia en el mercado, nos hemos
               consolidado como la opción más confiable en servicios de
               mantenimiento de extintores en la región. Nuestra misión es
               garantizar que cada equipo funcione perfectamente cuando más lo
@@ -64,7 +64,7 @@ const WhyChooseUs = () => {
             <div className="grid grid-cols-3 gap-6">
               <div className="text-center p-4 bg-card rounded-xl shadow-soft">
                 <p className="text-3xl lg:text-4xl font-heading font-bold text-primary">
-                  1000+
+                  200+
                 </p>
                 <p className="text-sm text-muted-foreground mt-1">
                   Clientes Atendidos
@@ -72,7 +72,7 @@ const WhyChooseUs = () => {
               </div>
               <div className="text-center p-4 bg-card rounded-xl shadow-soft">
                 <p className="text-3xl lg:text-4xl font-heading font-bold text-primary">
-                  5000+
+                  500+
                 </p>
                 <p className="text-sm text-muted-foreground mt-1">
                   Extintores Servidos

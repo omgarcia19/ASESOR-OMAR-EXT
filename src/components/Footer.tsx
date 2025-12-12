@@ -31,7 +31,7 @@ const Footer = () => {
                 <Shield className="w-7 h-7 text-primary-foreground" />
               </div>
               <div>
-                <p className="font-heading font-bold text-lg">ING. Omar García</p>
+                <p className="font-heading font-bold text-lg">Asesor Omar Garcia</p>
                 <p className="text-xs text-secondary-foreground/70">
                   Servicios de Extintores
                 </p>
@@ -117,7 +117,7 @@ const Footer = () => {
         <div className="container-custom py-6">
           <div className="flex flex-col sm:flex-row justify-between items-center gap-4">
             <p className="text-sm text-secondary-foreground/60 text-center sm:text-left">
-              © {currentYear} ING. Omar García - Servicios de Extintores. Todos los
+              © {currentYear} Asesor Omar Garcia - Servicios de Extintores. Todos los
               derechos reservados.
             </p>
             <p className="text-sm text-secondary-foreground/60">

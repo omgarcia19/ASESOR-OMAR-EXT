@@ -92,12 +92,12 @@ const Hero = () => {
 
               {/* Floating Stats */}
               <div className="absolute -top-4 -right-4 bg-card p-4 rounded-xl shadow-medium animate-float" style={{ animationDelay: "0.5s" }}>
-                <p className="text-3xl font-heading font-bold text-primary">15+</p>
+                <p className="text-3xl font-heading font-bold text-primary">5+</p>
                 <p className="text-sm text-muted-foreground">Años de Experiencia</p>
               </div>
 
               <div className="absolute -bottom-4 -left-4 bg-card p-4 rounded-xl shadow-medium animate-float" style={{ animationDelay: "1s" }}>
-                <p className="text-3xl font-heading font-bold text-primary">1000+</p>
+                <p className="text-3xl font-heading font-bold text-primary">200+</p>
                 <p className="text-sm text-muted-foreground">Clientes Satisfechos</p>
               </div>
             </div>

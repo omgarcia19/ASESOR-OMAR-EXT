@@ -23,7 +23,7 @@ const Header = () => {
             </div>
             <div className="hidden sm:block">
               <p className="font-heading font-bold text-lg text-foreground leading-tight">
-                ING. Omar García
+                Asesor Omar Garcia
               </p>
               <p className="text-xs text-muted-foreground">
                 Servicios de Extintores

@@ -24,7 +24,7 @@ const About = () => {
                   <Shield className="w-16 h-16 text-primary-foreground" />
                 </div>
                 <h3 className="font-heading text-2xl lg:text-3xl font-bold text-secondary-foreground mb-2">
-                  ING. Omar García
+                  Asesor Omar Garcia
                 </h3>
                 <p className="text-secondary-foreground/70 mb-6">
                   Ingeniero en Seguridad Industrial
@@ -67,7 +67,7 @@ const About = () => {
             </h2>
             <div className="space-y-4 text-muted-foreground leading-relaxed">
               <p>
-                Soy el Ing. Omar García, profesional especializado en seguridad
+                Soy Asesor Omar Garcia, profesional especializado en seguridad
                 contra incendios con más de 15 años de experiencia brindando
                 servicios de mantenimiento de extintores en México.
               </p>
