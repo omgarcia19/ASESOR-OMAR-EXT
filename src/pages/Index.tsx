@@ -1,13 +1,40 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import { Helmet } from "react-helmet-async";
+import Header from "@/components/Header";
+import Hero from "@/components/Hero";
+import Services from "@/components/Services";
+import WhyChooseUs from "@/components/WhyChooseUs";
+import About from "@/components/About";
+import Contact from "@/components/Contact";
+import Footer from "@/components/Footer";
 
 const Index = () => {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-background">
-      <div className="text-center">
-        <h1 className="mb-4 text-4xl font-bold">Welcome to Your Blank App</h1>
-        <p className="text-xl text-muted-foreground">Start building your amazing project here!</p>
+    <>
+      <Helmet>
+        <title>Mantenimiento de Extintores Profesional | ING. Omar García</title>
+        <meta
+          name="description"
+          content="Servicios profesionales de mantenimiento, recarga, inspección y venta de extintores en Ciudad de México. Cumplimiento de normativas oficiales. Cotización gratuita."
+        />
+        <meta
+          name="keywords"
+          content="mantenimiento extintores, recarga extintores, inspección extintores, venta extintores, seguridad contra incendios, CDMX"
+        />
+        <link rel="canonical" href="https://extintoresgarcia.mx" />
+      </Helmet>
+
+      <div className="min-h-screen">
+        <Header />
+        <main>
+          <Hero />
+          <Services />
+          <WhyChooseUs />
+          <About />
+          <Contact />
+        </main>
+        <Footer />
       </div>
-    </div>
+    </>
   );
 };
 
