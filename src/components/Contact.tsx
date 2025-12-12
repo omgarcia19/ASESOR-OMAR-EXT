@@ -36,14 +36,14 @@ const Contact = () => {
     {
       icon: Phone,
       title: "Teléfono",
-      value: "+52 123 456 7890",
-      href: "tel:+521234567890",
+      value: "220 166 4506",
+      href: "tel:+522201664506",
     },
     {
       icon: MessageCircle,
       title: "WhatsApp",
-      value: "+52 123 456 7890",
-      href: "https://wa.me/521234567890",
+      value: "55 5462 0712",
+      href: "https://wa.me/5215554620712",
     },
     {
       icon: Mail,
@@ -116,7 +116,7 @@ const Contact = () => {
               asChild
             >
               <a
-                href="https://wa.me/521234567890?text=Hola,%20me%20interesa%20información%20sobre%20sus%20servicios%20de%20extintores"
+                href="https://wa.me/5215554620712?text=Hola,%20me%20interesa%20información%20sobre%20sus%20servicios%20de%20extintores"
                 target="_blank"
                 rel="noopener noreferrer"
               >
